@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="FduIHp" name="Tri-Pent-Tri" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" pluginFormats="buildLV2,buildStandalone,buildVST3"
+              companyName="Haba the Jut" companyWebsite="https://hagenbarz.de"
+              companyEmail="mail@hagenbarz.de" pluginManufacturerCode="HbTJ">
+  <MAINGROUP id="doiqki" name="Tri-Pent-Tri">
+    <GROUP id="{3DF5B283-CA0F-B95A-1055-D37FD8F903FA}" name="Source">
+      <FILE id="BrdSig" name="BrandSignature.h" compile="0" resource="0"
+            file="Source/BrandSignature.h"/>
+      <FILE id="PrsMgr" name="PresetManager.h" compile="0" resource="0" file="Source/PresetManager.h"/>
+      <FILE id="TptDsp" name="TriPentTriDSP.h" compile="0" resource="0" file="Source/TriPentTriDSP.h"/>
+      <FILE id="MzdfAz" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="ILqT8n" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="DBn33z" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="jCM2of" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <LINUX_MAKE targetFolder="Builds/LinuxMakefile">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="0" name="Debug" targetName="Tri-Pent-Tri" extraCompilerFlags="-fno-math-errno"
+                       extraLinkerFlags="-flto" linkTimeOptimisation="1" vst3BinaryLocation="$(HOME)'/.vst3/Haba the Jut'"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="Tri-Pent-Tri" extraCompilerFlags="-fno-math-errno"
+                       extraLinkerFlags="-flto" linkTimeOptimisation="1" vst3BinaryLocation="$(HOME)'/.vst3/Haba the Jut'"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../git/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../git/JUCE/modules"/>
+      </MODULEPATHS>
+    </LINUX_MAKE>
+  </EXPORTFORMATS>
+</JUCERPROJECT>

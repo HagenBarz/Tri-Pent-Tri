@@ -1,0 +1,16 @@
+# JUCE Projucer generated folders (keep *.jucer tracked)
+Builds/
+JuceLibraryCode/
+
+# CMake build directories & local packaging
+build/
+build-cmake/
+dist/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
